@@ -40,7 +40,7 @@ document.querySelector("#save").onclick = async () => {
       if (!(error instanceof TypeError)) throw error;
     }
     const url = "data:application/json;charset=utf-8," + encodeURIComponent(JSON.stringify(record, null, 2));
-    await chrome.downloads.download({url, filename: "cubox/" + record.platform + "-" + (["web","link"].includes(record.platform) ? "article" : record.id) + ".json"});
+    await chrome.downloads.download({url, filename: "shiye/" + record.platform + "-" + (["web","link"].includes(record.platform) ? "article" : record.id) + ".json"});
     message.textContent = "本地库未连接，已下载 JSON，可稍后导入。";
   } catch (error) {
     message.textContent = error.message;
