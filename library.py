@@ -31,7 +31,7 @@ def web_url(value):
 
 
 def webpage(url):
-    with requests.get(url, stream=True, timeout=12, headers={'User-Agent':'PersonalReadingLibrary/1.0'}) as response:
+    with requests.get(url, stream=True, timeout=12, headers={'User-Agent':'Shiye/1.0'}) as response:
         response.raise_for_status()
         if 'html' not in response.headers.get('Content-Type',''):
             raise ValueError('链接没有返回 HTML，可选择仅存链接')
