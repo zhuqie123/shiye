@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+inbox/
+samples/
+library.sqlite3*
+手机配对地址.txt
+.DS_Store
+.env
+.env.*
+*.zip

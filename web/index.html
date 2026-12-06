@@ -1,0 +1,17 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>拾页 · 个人收藏库</title>
+<link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script>
+</head><body>
+<aside id="sidebar"><div class="brand"><span aria-hidden="true" class="brandmark">▰</span>拾页</div>
+<button class="primary" id="add">＋ 新建收藏</button><nav id="nav" aria-label="收藏导航"></nav>
+<button id="imp">⇩　导入收藏</button><input type="file" accept=".json" id="file" hidden></aside>
+<main><header class="topbar"><button id="menu" aria-label="切换侧栏" aria-expanded="false">☰</button><span class="crumb">个人空间　/　<strong id="location">我的收藏</strong></span>
+<label class="searchbox"><span aria-hidden="true">⚲</span><input type="search" id="search" placeholder="搜索当前列表" aria-label="搜索标题、正文、标签或笔记"><kbd>⌘ K</kbd></label></header>
+<section class="layout"><section class="listing"><div class="listhead"><div><h1 id="sectionTitle"></h1><p id="count"></p></div>
+<div class="display"><select id="sort" aria-label="收藏排序"><option value="new">最近收藏</option><option value="old">最早收藏</option><option value="title">标题顺序</option></select>
+<div class="switch"><button id="grid" aria-label="画廊视图" title="画廊视图">▦</button><button id="compact" aria-label="列表视图" title="列表视图">☷</button></div></div></div>
+<div id="list"></div></section><article id="reader" hidden aria-label="阅读器"></article></section></main>
+<dialog id="dialog" aria-labelledby="captureTitle"><form id="capture"><h2 id="captureTitle">新建收藏</h2><label for="share">链接或完整分享文案</label><textarea id="share" rows="5" required></textarea><p role="status" id="status"></p><footer><button type="button" id="cancel">关闭</button><button id="link" type="button">仅存链接</button><button class="primary">抓取并收藏</button></footer></form></dialog>
+<div id="toast" role="status" hidden></div></body></html>
